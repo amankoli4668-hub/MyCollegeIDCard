@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, #cbd5e0 , #07294b);
+}
+
+.id-card {
+    width: 340px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    position: relative;
+}
+
+.card-header {
+    background: linear-gradient(180deg, #08284a, #0a3a65);
+    padding: 28px 0 100px;
+    text-align: center;
+    color: white;
+}
+
+.logo {
+    height: 55px;
+    width: 55px;
+    border-radius: 50%;
+}
+
+.card-header p {
+    color: white;
+    font-size: 16px;
+}
+
+.card-wrap {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 120px;
+    height: 140px;
+    width: 130px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    overflow: hidden;
+}
+
+.photo {
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.card-body {
+    padding: 90px 24px 20px;
+    text-align: center;
+}
+
+.student-name {
+    font-size: larger;
+    font-weight: bold;
+    color: #0b2742;
+    margin-bottom: 4px;
+}
+
+.college {
+    font-size: 15px;
+    color: #334155;
+}
+
+.divider {
+    margin: 18px auto;
+    width: 190px;
+    border-top: 1px solid #e6e9ee;
+}
+
+.details p {
+    color: #344154;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.id-line {
+    margin: 18px auto;
+    display: inline-block;
+    background-color:  #07294b;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.id-lable {
+    margin: 6px;
+    opacity: 0.9;
+    font-weight: 600;
+}
+
+.barcode {
+    margin: 18px auto 8px;
+    width: 60%;
+    height: 32px;
+    background-image:  repeating-linear-gradient(90deg, #0b2742 0 4px, #fff 4px 8px);
+}
+
+.card-footer {
+    background-color: #f9fafb;
+    padding: 10px 18px;
+    text-align: center;
+    border-top: 1px solid #e6e9ee;
+}
+
+.footer-text {
+    color: rgb(0, 80, 104);
+    font-size: 12px;
+}
